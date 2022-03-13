@@ -1,6 +1,6 @@
 # Welcome to the Crusade Mod wiki!
 
-![Crusade Title](https://ibb.co/H2pJtyF)
+![Crusade Title](https://imgur.com/vaKPsO8)
 
 Feel free to have a look!
 
